@@ -3,7 +3,7 @@
 Phrase choc : Dans cette forêt, els voix que tu connais sont celles que tu dois craindre
 
 - Type de projet : film (prise de vue réelle)
-- Auteur : ...
+- Auteur : Alexis Exina
 
 ## 1. L'analyse des besoins
 
